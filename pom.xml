@@ -1,0 +1,51 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>org.bedework</groupId>
+    <artifactId>bedework-parent</artifactId>
+    <version>260-SNAPSHOT</version>
+  </parent>
+
+  <artifactId>bw-util-dates</artifactId>
+  <version>6.0.0-SNAPSHOT</version>
+  <name>Bedework: Process dates</name>
+  <description>Processing of dates for bedework</description>
+  <url>https://github.com/Bedework/bw-util-dates</url>
+
+  <scm>
+    <connection>scm:git:git@github.com:Bedework/bw-util-dates.git</connection>
+    <developerConnection>scm:git:git@github.com:Bedework/bw-util-dates.git</developerConnection>
+    <url>https://github.com/Bedework/bw-util-dates</url>
+    <tag>HEAD</tag>
+  </scm>
+
+  <properties>
+    <!-- Need to figure out how to initialize timezones -->
+    <maven.skip.tests>true</maven.skip.tests>
+  </properties>
+
+  <dependencies>
+    <!-- Bedework Dependencies -->
+
+    <dependency>
+      <groupId>org.bedework</groupId>
+      <artifactId>bw-base</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>org.bedework</groupId>
+      <artifactId>bw-util-misc</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>org.bedework</groupId>
+      <artifactId>bw-util-tz</artifactId>
+    </dependency>
+
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter-api</artifactId>
+    </dependency>
+  </dependencies>
+</project>
